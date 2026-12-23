@@ -17,6 +17,9 @@ Todos os projetos usam **dados e produtos fictícios**, gerados pelo próprio c�
 |---|---|---|
 | [Dashboard do funil da carteira digital](https://github.com/marcelamasiero/dashboard-funil-carteira-digital) · [demonstração](https://marcelamasiero.github.io/dashboard-funil-carteira-digital/demo/) | Quantos clientes adicionam o cartão à carteira do celular, e onde os outros desistem? | Web app em Google Apps Script com funil app + base transacional, abas diária, semanal e mensal, destaques automáticos, recusas do token e alerta no Google Chat |
 | [Dashboard de produtos financeiros de cartão](https://github.com/marcelamasiero/dashboard-produtos-cartoes) · [demonstração](https://marcelamasiero.github.io/dashboard-produtos-cartoes/demo/) | Quanto cada produto de crédito contrata, rende e perde, e como está contra o orçado? | Web app em Google Apps Script com visão transacional de 5 produtos, real x orçado, YoY, YTD, velocímetros de meta, margem antes e depois das perdas e risco x retorno |
+| [Funil e teste A/B de contratação de cartão](https://github.com/marcelamasiero/analise-funil-teste-ab) | Onde o cliente desiste da contratação e a nova tela de cadastro funciona? | Funil por etapa e canal, teste A/B com intervalo de confiança, leitura por segmento e tamanho de amostra, em Python |
+| [Segmentação de clientes em atraso para a cobrança](https://github.com/marcelamasiero/segmentacao-cobranca) | Uma mesma mensagem de cobrança serve para todo mundo? | Clusterização (K-Means), perfil de cada grupo e teste de tom de voz por grupo, em Python |
+| [Previsão de vendas e fluxo de caixa para PMEs](https://github.com/marcelamasiero/previsao-caixa-pme) | Vai faltar dinheiro no caixa nos próximos 90 dias? | Modelo de previsão testado no passado, faixa de incerteza e dias de risco no caixa, em Python |
 
 ### Ferramentas
 
